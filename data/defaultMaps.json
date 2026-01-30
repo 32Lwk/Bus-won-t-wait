@@ -1,0 +1,38 @@
+[
+  {
+    "id": "default-1",
+    "name": "サンプルマップ1",
+    "difficulty": "easy",
+    "size": {
+      "width": 800,
+      "height": 600
+    },
+    "pieces": [
+      {
+        "id": "piece-1",
+        "data": "M 100 100 L 200 100 L 200 200 L 100 200 Z",
+        "position": { "x": 100, "y": 100 }
+      },
+      {
+        "id": "piece-2",
+        "data": "M 200 100 L 300 100 L 300 200 L 200 200 Z",
+        "position": { "x": 200, "y": 100 }
+      },
+      {
+        "id": "piece-3",
+        "data": "M 100 200 L 200 200 L 200 300 L 100 300 Z",
+        "position": { "x": 100, "y": 200 }
+      },
+      {
+        "id": "piece-4",
+        "data": "M 200 200 L 300 200 L 300 300 L 200 300 Z",
+        "position": { "x": 200, "y": 200 }
+      }
+    ],
+    "metadata": {
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "author": "system"
+    }
+  }
+]
+
